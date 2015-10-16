@@ -3,13 +3,13 @@ The <a href='http://www.extensiblecatalog.org'>eXtensible Catalog (XC)</a> proje
 Please visit our project website at http://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
 
 ### Latest News ###
-  * **Update:** 2015-07-09: 1.5.5 released.  See [release notes](http://code.google.com/p/xcmetadataservicestoolkit/wiki/ReleaseNotes)
+  * **Update:** 2015-07-09: 1.5.5 released.  See [release notes](ReleaseNotes)
 
-  * **Update:** 2014-10-22: 1.5.4 released.  See [release notes](http://code.google.com/p/xcmetadataservicestoolkit/wiki/ReleaseNotes)
+  * **Update:** 2014-10-22: 1.5.4 released.  See [release notes](ReleaseNotes)
 
-  * **Update:** 2014-04-16: 1.5.3 released.  See [release notes](http://code.google.com/p/xcmetadataservicestoolkit/wiki/ReleaseNotes)
+  * **Update:** 2014-04-16: 1.5.3 released.  See [release notes](ReleaseNotes)
 
-  * **Update:** 2014-01-28: 1.5.2 released.  See [release notes](http://code.google.com/p/xcmetadataservicestoolkit/wiki/ReleaseNotes)
+  * **Update:** 2014-01-28: 1.5.2 released.  See [release notes](ReleaseNotes)
 
   * **Issue Tracking and public access** now in [Jira](http://jira.carli.illinois.edu:8080/browse/MST)
 
