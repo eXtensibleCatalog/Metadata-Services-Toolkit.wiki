@@ -1,4 +1,4 @@
-    * [Downloads](Downloads)
+  * [Downloads](Downloads)
   * Installing the Toolkit
     * [Hardware Requirements](HardwareRequirements)
     * Installing 3rd Party Tools
