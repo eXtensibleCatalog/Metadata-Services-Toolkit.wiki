@@ -1,5 +1,4 @@
-  * [Try the Demo](http://demo.extensiblecatalog.org/)
-  * [Downloads](Downloads)
+    * [Downloads](Downloads)
   * Installing the Toolkit
     * [Hardware Requirements](HardwareRequirements)
     * Installing 3rd Party Tools
