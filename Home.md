@@ -1,8 +1,10 @@
-The <a href='http://www.extensiblecatalog.org'>eXtensible Catalog (XC)</a> project is an open-source suite of applications that provides libraries with an alternative way to reveal their collections to library users.
+The <a href='https://www.extensiblecatalog.org'>eXtensible Catalog (XC)</a> project is an open-source suite of applications that provides libraries with an alternative way to reveal their collections to library users.
 
-Please visit our project website at http://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
+Please visit our project website at https://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
 
 ### Latest News ###
+  * **Issue Tracking and public access** now in GitHub (Oct. 2015)
+
   * **Update:** 2015-07-09: 1.5.5 released.  See [release notes](ReleaseNotes)
 
   * **Update:** 2014-10-22: 1.5.4 released.  See [release notes](ReleaseNotes)
@@ -10,8 +12,6 @@ Please visit our project website at http://www.extensiblecatalog.org for a more 
   * **Update:** 2014-04-16: 1.5.3 released.  See [release notes](ReleaseNotes)
 
   * **Update:** 2014-01-28: 1.5.2 released.  See [release notes](ReleaseNotes)
-
-  * **Issue Tracking and public access** now in [Jira](http://jira.carli.illinois.edu:8080/browse/MST)
 
 ### Metadata Services Toolkit ###
 
@@ -30,5 +30,3 @@ The following services will be included in a future release of the Metadata Serv
   * Aggregation
 
 Additional information about the Metadata Services Toolkit and its services can be found in the metadata white paper, "<a href='http://hdl.handle.net/1802/6377'>Supporting the eXtensible Catalog through Metadata Design and Services</a>".
-
-The software code repository for the Metadata Services Toolkit is: http://code.google.com/p/xcmetadataservicestoolkit
